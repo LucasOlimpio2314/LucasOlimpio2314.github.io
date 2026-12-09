@@ -1,8 +1,8 @@
 /* Portfólio · estrutura de página do Notion + acabamento iOS */
 :root {
   --text: #1c1c1e;
-  --muted: rgba(60, 60, 67, .62);
-  --faint: rgba(60, 60, 67, .36);
+  --muted: rgba(60, 60, 67, .82);   /* contraste AA */
+  --faint: rgba(60, 60, 67, .72);
   --line: rgba(60, 60, 67, .14);
   --hover: rgba(120, 120, 128, .10);
   --fill: #f2f2f7;            /* systemGroupedBackground */
@@ -372,3 +372,14 @@ button.mini:hover { transform: translateY(-4px) rotate(-3deg); }
 .summary ul.bul li { padding: 2px 0; }
 h2 { margin-top: 1.7em; }
 @media (max-width: 680px) { .cover { min-height: 120px; height: 16vh; } }
+
+/* ===== correções da revisão ===== */
+button.btn { border: 0; font-family: inherit; cursor: pointer; }
+button.placeholder { display: block; width: 100%; text-align: left; border: 0; background: none; font: inherit; color: var(--faint); }
+button.placeholder:hover, button.placeholder:focus-visible { background: var(--fill); }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 6px; }
+@media (pointer: coarse) { button.placeholder { display: none; } }
+@media (max-width: 680px) {
+  .mini { width: 64px; height: 88px; right: 6px; bottom: 6px; opacity: .95; }
+  .page { padding-bottom: 110px; }
+}
